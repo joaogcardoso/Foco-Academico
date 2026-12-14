@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Foco Acad\u00eamico",
+    "slug": "foco-academico",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "focoacademico",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Precisamos de acesso \u00e0 sua galeria para anexar fotos de cadernos, quadros ou materiais \u00e0s suas tarefas.",
+        "NSCameraUsageDescription": "Precisamos de acesso \u00e0 c\u00e2mera para fotografar anota\u00e7\u00f5es e materiais de estudo."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#312E81"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permitir que Foco Acad\u00eamico acesse suas fotos para anexar materiais de estudo.",
+          "cameraPermission": "Permitir que Foco Acad\u00eamico use a c\u00e2mera para fotografar anota\u00e7\u00f5es e quadros."
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
