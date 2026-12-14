@@ -17,8 +17,8 @@ const SECURE_SESSION_KEY = 'foco_academico_session_v1';
 const DEFAULT_USERS: User[] = [
   {
     id: DEMO_USER_ID,
-    name: 'Mariana Souza',
-    course: 'Sistemas de Informação',
+    name: 'João Gabriel Cardoso',
+    course: 'Engenharia da Computação',
     email: 'estudante@focoacademico.app',
     password: 'Estudo@2026',
   },
