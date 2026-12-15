@@ -30,8 +30,18 @@ Aplicação mobile desenvolvida em **React Native com Expo (SDK 58)**, **Expo Ro
    ```
 
 ## Capturas de Tela (Smartphone)
-> Insira aqui as capturas de tela reais tiradas do smartphone durante a execução no Expo Go:
-> - `docs/01-login.png` — Tela de Login e validação
-> - `docs/02-tarefas.png` — Lista de Tarefas Acadêmicas (`FlatList`) e filtros
-> - `docs/03-nova-tarefa.png` — Formulário com anexo de foto (`expo-image-picker`)
-> - `docs/04-progresso.png` — Aba de Progresso dos Estudos e Perfil com Logout
+
+<table>
+  <tr>
+    <td align="center"><strong>Login</strong><br><img src="docs/01-login.jpeg" width="260" alt="Tela de login"></td>
+    <td align="center"><strong>Cadastro</strong><br><img src="docs/02-cadastro.jpeg" width="260" alt="Tela de cadastro"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Tarefas e prazos</strong><br><img src="docs/03-tarefas.jpeg" width="260" alt="Lista de tarefas"></td>
+    <td align="center"><strong>Nova atividade</strong><br><img src="docs/04-nova-tarefa.jpeg" width="260" alt="Cadastro de atividade"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Progresso</strong><br><img src="docs/05-progresso.jpeg" width="260" alt="Acompanhamento do progresso"></td>
+    <td align="center"><strong>Perfil</strong><br><img src="docs/06-perfil.jpeg" width="260" alt="Perfil do estudante"></td>
+  </tr>
+</table>
